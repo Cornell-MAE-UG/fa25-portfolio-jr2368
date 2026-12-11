@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 530" role="img" aria-label="Systems safety analytical framework">
+<rect width="1000" height="530" rx="16" fill="#f4f6f9"/>
+<text x="500" y="54" font-family="Arial,sans-serif" font-size="32" font-weight="bold" fill="#142c45" text-anchor="middle">BOEING 737 MAX | SYSTEMS SAFETY</text>
+<text x="500" y="84" font-family="Arial,sans-serif" font-size="17" fill="#4c6175" text-anchor="middle">Holistic engineering failure analysis</text>
+<rect x="40" y="120" width="300" height="90" rx="10" fill="#fff" stroke="#8da0b4" stroke-width="2"/><text x="190" y="156" font-family="Arial,sans-serif" font-size="22" font-weight="bold" text-anchor="middle" fill="#142c45">Technical design</text><text x="190" y="182" font-family="Arial,sans-serif" font-size="16" text-anchor="middle" fill="#4c6175">Flight-control architecture</text>
+<rect x="350" y="120" width="300" height="90" rx="10" fill="#fff" stroke="#8da0b4" stroke-width="2"/><text x="500" y="156" font-family="Arial,sans-serif" font-size="22" font-weight="bold" text-anchor="middle" fill="#142c45">Human factors</text><text x="500" y="182" font-family="Arial,sans-serif" font-size="16" text-anchor="middle" fill="#4c6175">Workload and training</text>
+<rect x="660" y="120" width="300" height="90" rx="10" fill="#fff" stroke="#8da0b4" stroke-width="2"/><text x="810" y="156" font-family="Arial,sans-serif" font-size="22" font-weight="bold" text-anchor="middle" fill="#142c45">Maintenance</text><text x="810" y="182" font-family="Arial,sans-serif" font-size="16" text-anchor="middle" fill="#4c6175">Diagnostics and integrity</text>
+<rect x="40" y="230" width="300" height="90" rx="10" fill="#fff" stroke="#8da0b4" stroke-width="2"/><text x="190" y="266" font-family="Arial,sans-serif" font-size="22" font-weight="bold" text-anchor="middle" fill="#142c45">Organization</text><text x="190" y="292" font-family="Arial,sans-serif" font-size="16" text-anchor="middle" fill="#4c6175">Program decision-making</text>
+<rect x="350" y="230" width="300" height="90" rx="10" fill="#fff" stroke="#8da0b4" stroke-width="2"/><text x="500" y="266" font-family="Arial,sans-serif" font-size="22" font-weight="bold" text-anchor="middle" fill="#142c45">Regulation</text><text x="500" y="292" font-family="Arial,sans-serif" font-size="16" text-anchor="middle" fill="#4c6175">Certification and oversight</text>
+<rect x="660" y="230" width="300" height="90" rx="10" fill="#fff" stroke="#8da0b4" stroke-width="2"/><text x="810" y="266" font-family="Arial,sans-serif" font-size="22" font-weight="bold" text-anchor="middle" fill="#142c45">Ethics</text><text x="810" y="292" font-family="Arial,sans-serif" font-size="16" text-anchor="middle" fill="#4c6175">Accountability and disclosure</text>
+<path d="M190 320 V350 H810 V320 M500 320 V376" stroke="#637c94" fill="none" stroke-width="3"/>
+<path d="M492 366 L500 380 L508 366" fill="#637c94"/>
+<rect x="180" y="382" width="640" height="100" rx="12" fill="#183853"/>
+<text x="500" y="424" text-anchor="middle" font-family="Arial,sans-serif" font-size="27" font-weight="bold" fill="white">Integrated safety assurance</text>
+<text x="500" y="454" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" fill="#dce7f0">Risk assessment · Corrective actions · Lessons learned</text>
+</svg>
