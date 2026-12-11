@@ -172,7 +172,3 @@ IDs used throughout the repository are stable references. Sources are linked, no
 ## Evidence interpretation
 
 The FAA review predates the Ethiopian final report. The BEA and NTSB later identified areas of disagreement with that report. These publications have different purposes and must not be treated as interchangeable. The portfolio does not resolve disputed technical details or make independent findings of legal liability.
-
-## Supporting documentation
-
-[Download full analysis and supporting files (ZIP)](https://cornell-mae-ug.github.io/fa25-portfolio-jr2368/assets/boeing-737-max-case-study.zip)
